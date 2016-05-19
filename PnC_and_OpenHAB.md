@@ -1,0 +1,44 @@
+
+
+#Connecting OpenHAB with Point and Control 
+In this Section it will be discussed how to setup Point and Control and OpenHAB to let them work together. 
+**This section is still under development**
+
+## Webpresences
+[OpenHAB](www.openhab.org)
+[Point and Control GitHub](https://github.com/teco-kit/PointAndControl)
+
+#Remarks to important Point and Control Functionalities for OpenHAB purpose
+- Devices are represented as virtual device objects containing
+    - Device-Type
+    - Display-Name for each device, chosen by user
+    - Unique ID in the Point and Control System
+    - A path to a control-site or the IP and Port of a real device or special formats for e.g. plugwise
+    - A virtual form represented as one ore multiple spheres (used to select a device by pointing)
+- There are two categories of Device-Types. For the connection with OpenHAB, the Type **ExternalDevice** is needed. It is used for storage of Device-representations from third-party-programs like OpenHAB
+- The Controls of devices are HTML-Pages displayed in the web-browser. 
+    - The control has to be created as a entity displayable by a web-browser (HTML-Page)
+    - The Path of these entities have to be specified a the device-creation-rpocess of the Point and Control System
+
+#Remarks to OpenHAB entities 
+In OpenHAB exists with others items (entities) and sitemaps (control pages). For how to create and use them. Visit the [OpenHAB Wiki](https://github.com/openhab/openhab/wiki)
+
+ ## Preconditions
+- **OpenHAB** (required Data available on [OpenHAB download page](http://www.openhab.org/getting-started/downloads.html)
+    - OpenHAB runtime downloaded and unpacked
+    - Add-ons (Bindings) needed for the Devices to be controlled must be downloaded and placed in OpenHabs addons folder 
+    - Since Point and Control and OpenHAB both use port 8080 as default, it is recommended to set the OpenHAB port to something different, HowTo presented after this chapter
+    - .items-File created in the Items-Folder
+    - OpenHab application running
+- **Point and Control** (Data available on [Point and Control GitHub](https://github.com/teco-kit/PointAndControl))
+    - Downloaded and Unpacked the Release or Clone and self-compile
+    - Room-measurements and Kinect Position set up. Optionally set Plugwise Host, Port and Path
+    - Point and Control-application running.
+
+#Configure Port of the OpenHAB runtime:
+- Navigate to unzipped OpenHAB core directory
+- Open start.bat (if using Windows-OS) or start.sh (if using another OS) with an editor.
+- Two rows are found there with the heading "::set ports for HTTP(S) server"
+- Set the Ports to your liking
+- *Reminder*: Point and Control runs on default also on port 8080
+    
