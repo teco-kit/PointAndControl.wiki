@@ -20,7 +20,7 @@ In this Section it will be discussed how to setup Point and Control and OpenHAB 
     - The control has to be created as a entity displayable by a web-browser (HTML-Page)
     - The Path of these entities have to be specified a the device-creation-rpocess of the Point and Control System
 
-##Remarks to OpenHAB entities 
+#Remarks to OpenHAB entities 
 In OpenHAB exists with others items (entities) and sitemaps (control pages). For how to create and use them. Visit the [OpenHAB Wiki](https://github.com/openhab/openhab/wiki)
 
  ## Preconditions
