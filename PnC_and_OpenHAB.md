@@ -52,5 +52,5 @@ In OpenHAB exists with others items (entities) and sitemaps (control pages). For
 7.  Create the Device by clicking "Gerät hinzufügen" (add device)
 8.	Add one or more positions for the created Point and Control device
 9.	Use the selection-process by pointing and clicking on a created device to select it. 
-10.	When a connected OpenHAB device (like the one created in steps 1. to 7.) is hit, the OpenHAB web app will be called with the sitemap specified in the path. 
+10.	When a connected OpenHAB device (like the one created in steps 1. to 7.) is hit, the URL given in the device-creation-process is called (OpenHAB App with the corresponding sitemap). 
 
