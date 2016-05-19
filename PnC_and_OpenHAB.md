@@ -5,8 +5,8 @@ In this Section it will be discussed how to setup Point and Control and OpenHAB 
 **This section is still under development**
 
 ## Webpresences
-[OpenHAB](www.openhab.org)
-[Point and Control GitHub](https://github.com/teco-kit/PointAndControl)
+[OpenHAB](www.openhab.org)    
+[Point and Control GitHub](https://github.com/teco-kit/PointAndControl)    
 
 #Remarks to important Point and Control Functionalities for OpenHAB purpose
 - Devices are represented as virtual device objects containing
