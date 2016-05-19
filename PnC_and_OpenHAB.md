@@ -41,4 +41,16 @@ In OpenHAB exists with others items (entities) and sitemaps (control pages). For
 - Two rows are found there with the heading "::set ports for HTTP(S) server"
 - Set the Ports to your liking
 - *Reminder*: Point and Control runs on default also on port 8080
-    
+
+##Example of creating a device, conntected to OpenHAB and Point and Control
+1.	Create an OpenHAB item and bind it to a real life object (e.g. to a Philips Hue with the ID = 1).
+2.	Create an OpenHAB Sitemap with control(s) for the device you want to control or place them in an existing one. For additional behaviour specify OpenHAB rules.
+3.	Open the Point-and-Control Page, press "überspringen"(skip), "Bearbeiten"(edit) and "Gerät hinzufügen"(add device). Write DeviceType: "ExternalDevice"
+4.	Specify the "DeviceID" as the exact same as the "Itemname" of the item you created in step 1
+5.  Specify the URL with the URL call to the fitting OpenHAB-sitemap to the OpenHAB Item with the OpenHAB app. (http://*ip*:*port*/openhab.app?sitemap=*Sitemap-Name*, IP and Port of the OpenHAB application)
+6.	Specify the name you want the Device to get displayed in the Point and Control Web-app. 
+7.  Create the Device by clicking "Gerät hinzufügen" (add device)
+8.	Add one or more positions for the created Point and Control device
+9.	Use the selection-process by pointing and clicking on a created device to select it. 
+10.	When a connected OpenHAB device (like the one created in steps 1. to 7.) is hit, the OpenHAB web app will be called with the sitemap specified in the path. 
+
