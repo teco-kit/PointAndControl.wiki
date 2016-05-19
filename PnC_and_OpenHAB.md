@@ -5,13 +5,13 @@ In this Section it will be discussed how to setup Point and Control and OpenHAB 
 **This section is still under development**
 
 ## Webpresences
-[OpenHAB](www.openhab.org)    
+[OpenHAB](http://www.openhab.org)    
 [Point and Control GitHub](https://github.com/teco-kit/PointAndControl)    
 
-##Remarks to important Point and Control Functionalities for OpenHAB purpose
+##Remarks to important Point and Control functionalities for OpenHAB purpose
 - Devices are represented as virtual device objects containing
     - Device-Type
-    - Display-Name for each device, chosen by user
+    - Name to Display to User, specified by user
     - Unique ID in the Point and Control System
     - A path to a control-site or the IP and Port of a real device or special formats for e.g. plugwise
     - A virtual form represented as one ore multiple spheres (used to select a device by pointing)
