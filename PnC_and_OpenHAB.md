@@ -8,7 +8,7 @@ In this Section it will be discussed how to setup Point and Control and OpenHAB 
 [OpenHAB](www.openhab.org)    
 [Point and Control GitHub](https://github.com/teco-kit/PointAndControl)    
 
-#Remarks to important Point and Control Functionalities for OpenHAB purpose
+##Remarks to important Point and Control Functionalities for OpenHAB purpose
 - Devices are represented as virtual device objects containing
     - Device-Type
     - Display-Name for each device, chosen by user
@@ -20,10 +20,10 @@ In this Section it will be discussed how to setup Point and Control and OpenHAB 
     - The control has to be created as a entity displayable by a web-browser (HTML-Page)
     - The Path of these entities have to be specified a the device-creation-rpocess of the Point and Control System
 
-#Remarks to OpenHAB entities 
-In OpenHAB exists with others items (entities) and sitemaps (control pages). For how to create and use them. Visit the [OpenHAB Wiki](https://github.com/openhab/openhab/wiki)
+##Remarks to OpenHAB entities 
+In OpenHAB exists with others items (entities) and sitemaps (control pages). For how to create and use them. Visit the [OpenHAB Wiki](https://github.com/openhab/openhab/wiki)     
 
- ## Preconditions
+##Preconditions
 - **OpenHAB** (required Data available on [OpenHAB download page](http://www.openhab.org/getting-started/downloads.html)
     - OpenHAB runtime downloaded and unpacked
     - Add-ons (Bindings) needed for the Devices to be controlled must be downloaded and placed in OpenHabs addons folder 
@@ -35,7 +35,7 @@ In OpenHAB exists with others items (entities) and sitemaps (control pages). For
     - Room-measurements and Kinect Position set up. Optionally set Plugwise Host, Port and Path
     - Point and Control-application running.
 
-#Configure Port of the OpenHAB runtime:
+##Configure Port of the OpenHAB runtime:
 - Navigate to unzipped OpenHAB core directory
 - Open start.bat (if using Windows-OS) or start.sh (if using another OS) with an editor.
 - Two rows are found there with the heading "::set ports for HTTP(S) server"
