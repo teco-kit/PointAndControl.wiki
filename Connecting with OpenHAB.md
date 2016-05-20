@@ -21,7 +21,7 @@ In this Section it will be discussed how to setup Point and Control and OpenHAB 
     - The Path of these entities have to be specified a the device-creation-rpocess of the Point and Control System
 
 ##Remarks to OpenHAB entities 
-In OpenHAB exists with others items (entities) and sitemaps (control pages). For how to create and use them. Visit the [OpenHAB Wiki](https://github.com/openhab/openhab/wiki)     
+In OpenHAB exists, among others, items (entities) and sitemaps (control pages). For how to create and use them, visit the [OpenHAB Wiki](https://github.com/openhab/openhab/wiki)     
 
 ##Preconditions
 - **OpenHAB** (required Data available on [OpenHAB download page](http://www.openhab.org/getting-started/downloads.html)
