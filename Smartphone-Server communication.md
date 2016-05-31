@@ -48,7 +48,7 @@ A special class to wrap the dictionary exists with the Keys as constant strings 
 - **deviceTypes** - types of available devices   
    
 
-The response dictionary has at least the two Keys (Standard-Keys):
+The response dictionary has at least the two Keys (Default-Keys):
 - success
 - msg    
       
@@ -59,14 +59,14 @@ Commands (for cmd = ...) are strong marked and values (for val = ...) are presen
 
 - **addUser**: Adds the User to the System identified by his IP-Address
     - Response: 
-        - Standard-Keys
+        - Default-Keys
         - trackingId - if Kinect attached: Body-ID of a Kinect-Body assigned to the user  
 - **close**: removes the user with his IP-Address from the System
     - Response:
-        - Standard-Keys
+        - Default-Keys
 - **list**: retrieves a list of all devices with their name and id
     - Response:
-        - Standard-Keys
+        - Default-Keys
         - devices - a serialized array with devices represented by name and id as strings 
 - **activateGestureCtrl**: If all Preconditions are met (user in Kinect view, Kinect attached and registration gesture performed), a Kinect-Body will be attached to the user and the gesture control can now be used.
     - Response: 
@@ -74,13 +74,13 @@ Commands (for cmd = ...) are strong marked and values (for val = ...) are presen
         - trackingId - Body-ID assigned by Kinect
 - **selectDevice**: The pointing direction of the user will be evaluated and used by the selection-algorithm. It will be decided if one or more devices are hit. They will be returned as an serialized array containing name and ID for each device.
     - Response:
-        - Standard-Keys
+        - Default-Keys
         - devices - a serialized array of device representations with name and id for each found device 
 - **addDevice**: Adds a new Device to the System. Specifications have to be given with the Value as Parameters
     - _values_:
         - type (mandatory) - Type of the device
         - name (mandatory) - Name to display the device to the user
-        - id (Obligatory with type "externalDevice", else not needed) - Unique identifier in the System
+        - id (optional with type "externalDevice", else not needed) - Unique identifier in the System
         - path (In GUI named URL) (Mandatory, for native Point and Control device-types requirements how to be written in the corresponding classes) - path to the control-page of the device or properties need to connect to it 
     - Response: 
         - msg - contains device id
@@ -100,17 +100,17 @@ Commands (for cmd = ...) are strong marked and values (for val = ...) are presen
     - _values_: 
         - id - id of the device the pointing-vectors should be deleted from
     - Response: 
-        - Standard-Keys
+        - Default-Keys
         - vectorCount: current number of pointing-vectors of the device (should be 0)
         - vectorMin: minimal pointing-vectors needed for successful positioning/training
 - **deleteDevice**: Deletes a specified device from the server
     - _values_: 
         - id - the id of the device to be removed
     - Response: 
-        - Standard-Keys: msg contains string for user
+        - Default-Keys: msg contains string for user
 - **popup**: writes errors as a message to the user (used for polling) created through implicit-interaction with the system (e.g. by leaving the room)
     - Response: 
-        - Standard-Keys
+        - Default-Keys
 - **getDeviceTypes**: sends all available device types of the Point and Control-System to the smartphone
     - Response:
         - deviceTypes - array of the device-types available in the Point and Control-System
@@ -122,7 +122,7 @@ The following commands are available to devices:
 
 - getControlPath - returns the path/url to the control-page of the device specified. Also rerouts the browser with a 301 Message to the path/url.
     - Response:
-        - Standard-Keys
+        - Default-Keys
         - retStr - the path/url to the control
 - if a deviceID is specified but "cmd" is not "getControlPath", the Transmit-Method of the Device with the ID will be called with the specified "cmd" parameter
     - Response: 

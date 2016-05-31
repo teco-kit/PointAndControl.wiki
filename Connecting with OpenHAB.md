@@ -42,7 +42,7 @@ In OpenHAB exists, among others, items (entities) and sitemaps (control pages). 
 - Set the Ports to your liking
 - *Reminder*: Point and Control runs on default also on port 8080
 
-##Example of creating a device, conntected to OpenHAB and Point and Control
+##Example of creating a device connected to OpenHAB and Point and Control
 1.	Create an OpenHAB item and bind it to a real life object (e.g. to a Philips Hue with the ID = 1).
 2.	Create an OpenHAB Sitemap with control(s) for the device you want to control or place them in an existing one. For additional behaviour specify OpenHAB rules.
 3.	Open the Point-and-Control Page, press "überspringen"(skip), "Bearbeiten"(edit) and "Gerät hinzufügen"(add device). Write DeviceType: "ExternalDevice"
@@ -54,3 +54,12 @@ In OpenHAB exists, among others, items (entities) and sitemaps (control pages). 
 9.	Use the selection-process by pointing and clicking on a created device to select it. 
 10.	When a connected OpenHAB device (like the one created in steps 1. to 7.) is hit, the URL given in the device-creation-process is called (OpenHAB App with the corresponding sitemap). 
 
+##Alternative Method of the Branch "Repository-Extention"
+The Branch Repository-Extention adds a second method to add OpenHAB "devices" and their sitemap to Point and Control. In this approach a OpenHAB instance will targeted directly and every sitemap searched vor OpenHAB items.
+Each item will be translated to an ExternalDevice object and gets the first sitemap assigned it is found in. If the OpenHAB sitemaps are changed and items of sitemaps removed or added, the Devices will be updated.
+The use it apply following steps: 
+1. Follow the steps 1. and 2. of the Example above.  
+2. In step 3. choose as Device-Type "OpenHabRepo".
+3. Specify the URL with the IP and Port of wanted OpenHab-Application. (If same machine is possible: *localhost* must not be used).
+4. Every found item and their its first found sitemap is included and shown in the List menue. 
+5. Follow steps 8. to 10. for devices of your choosing  
